@@ -1,0 +1,9 @@
+# Arquivos binários: o git nunca deve converter fim de linha neles. No
+# Windows, a conversão LF → CRLF corrompia as texturas PPM (cores trocadas).
+*.ppm binary
+*.png binary
+*.gif binary
+*.m4a binary
+*.ogg binary
+*.mp3 binary
+*.wav binary

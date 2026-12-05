@@ -1,0 +1,9 @@
+build/
+sistema-solar
+.DS_Store
+# Música de fundo: a que vem com o projeto (domínio público) vai para o git;
+# uma música própria (musica.mp3 e outras) fica só no computador de cada um.
+assets/audio/*
+!assets/audio/LEIA-ME.txt
+!assets/audio/musica.m4a
+!assets/audio/musica.ogg
