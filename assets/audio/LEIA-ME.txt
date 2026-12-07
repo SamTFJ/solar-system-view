@@ -1,0 +1,15 @@
+Música de fundo
+
+O projeto já vem com uma música em domínio público:
+  "Vênus, a Portadora da Paz", da suíte Os Planetas, de Gustav Holst,
+  tocada pela Banda da Força Aérea dos Estados Unidos (obra do governo
+  americano, domínio público). Fonte: Wikimedia Commons,
+  https://commons.wikimedia.org/wiki/File:Holst-_venus.ogg
+  musica.m4a é a versão para o macOS (afplay); musica.ogg, para o Linux.
+
+O programa toca a música em loop enquanto estiver aberto; a tecla Tab liga
+e desliga.
+
+Para usar outra música, coloque aqui um arquivo chamado musica.mp3: ele tem
+prioridade. Use uma música que você tenha o direito de usar. O musica.mp3
+não vai para o git (.gitignore). No Linux, o .mp3 precisa do ffplay (ffmpeg).
